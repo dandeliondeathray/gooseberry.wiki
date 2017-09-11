@@ -1,0 +1,1 @@
+The Director service is Erik's attempt at the core logic.
